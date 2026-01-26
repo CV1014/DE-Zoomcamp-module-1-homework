@@ -1,8 +1,5 @@
 # DE-Zoomcamp-module-1-homework
 
---Q1--
-25.3
-
 --Q3--
 
 select count(*) as total_short_trips  from green_taxi_trips
